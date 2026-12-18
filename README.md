@@ -18,6 +18,8 @@ In *The Silent Guardian*, you play as a **ghost**, silently protecting a quiet v
 
 You can’t directly interact with the living. Instead, you must use your spectral powers to *haunt objects, create distractions, and ward off evil spirits*—all while managing your **limited energy**.
 
+Try our game here: [The Silent Guardian](https://sagaciouspangolin.itch.io/the-silent-guardian)
+
 ---
 
 ## 🌀 Core Gameplay Loop
